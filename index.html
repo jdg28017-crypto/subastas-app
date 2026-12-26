@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1f6f5c">
+<title>Subastas</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icono.svg">
+<link rel="apple-touch-icon" href="icono-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Subastas">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header>
+  <h1>Subastas</h1>
+  <span id="generado"></span>
+</header>
+<nav id="tabs" aria-label="Vistas">
+  <button data-v="todas" class="on">Abiertas</button>
+  <button data-v="nuevas">Nuevas</button>
+  <button data-v="interesantes">Interesantes</button>
+  <button data-v="seguimiento">Seguimiento</button>
+  <button data-v="descartadas">Descartadas</button>
+</nav>
+<section id="filtros">
+  <select id="f-perfil" aria-label="Zona"><option value="">Todas las zonas</option></select>
+  <select id="f-sem" aria-label="Puntuación">
+    <option value="">Toda puntuación</option><option value="ambar">Ámbar o verde</option><option value="verde">Solo verde</option>
+  </select>
+  <select id="f-orden" aria-label="Orden">
+    <option value="score">Mejor puntuación</option><option value="fin">Cierra antes</option>
+    <option value="valor">Más barata</option>
+  </select>
+</section>
+<p id="leyenda" class="mut"></p>
+<main id="lista"></main>
+<aside id="hoja" hidden></aside>
+<script src="app.js"></script>
+</body>
+</html>
